@@ -1,0 +1,29 @@
+# MIND-HD Default Configuration
+data_generation:
+  wiki_path: "data/wiki"
+  output_path: "data/output"
+  topk_first_token: 4
+  windows: 16
+
+model:
+  family: "llamabase"
+  type: "7b"
+  device: "auto"
+
+training:
+  train_epochs: 20
+  batch_size: 32
+  learning_rate: 5.0e-4
+  weight_decay: 1.0e-5
+  dropout: 0.2
+  seed: 0
+
+distilbert:
+  model_name: "distilbert-base-uncased"
+  input_size: 125
+  train_epochs: 3
+  batch_size: 8
+
+evaluation:
+  helm_data_path: "data/helm"
+  output_path: "results"
